@@ -1,7 +1,7 @@
 These are all the hooks included:
 
 ### xWarnPlayerWarned
-**Desc:** Ran whenever a player is warned. Can be used for automatic cooldown bans
+**Desc:** Ran whenever a player is warned. Can be used for automatic cooldown bans.
 
 | Arguments | Type |
 | ---------- |------|
@@ -28,3 +28,11 @@ hook.Add("xWarnPlayerWarned", "xWarnTest", function(warned, admin, reason)
 end)
 ```
 This example automatically bans any player (for 6 hours) that has >= 5 warnings in 24 hours.
+
+### xWarnWarningDeleted
+**Desc:** Ran whenever a warning is deleted.
+
+| Arguments | Type |
+| ---------- |------|
+| warnid | string |
+| admin | ply |
