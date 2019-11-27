@@ -5,7 +5,8 @@ These are all the hooks included:
 
 | Arguments | Type |
 | ---------- |------|
-| warned | ply |
+| warned | string |
+| warnedply | ply |
 | admin | ply |
 | reason | string |
 
