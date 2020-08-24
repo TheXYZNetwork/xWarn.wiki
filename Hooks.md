@@ -37,3 +37,20 @@ This example automatically bans any player (for 6 hours) that has >= 5 warnings 
 | ---------- |------|
 | warnid | string |
 | admin | ply |
+
+## Blockers
+
+### xWarnCanDeleteWarning
+**Desc:** Used to block a warning from being deleted.
+
+| Arguments | Type |
+| ---------- |------|
+| admin | ply |
+| warn | table |
+
+**Returns:**
+
+| Arguments | Type |
+| ---------- |------|
+| canDelete | boolean |
+| msg | string or nil |
