@@ -38,6 +38,13 @@ This example automatically bans any player (for 6 hours) that has >= 5 warnings 
 | warnid | string |
 | admin | ply |
 
+### xWarnWarnOnBan
+**Desc:** Ran whenever an automatic warning is added due to a ban.
+
+| Arguments | Type |
+| ---------- |------|
+| target | string |
+
 ## Blockers
 
 ### xWarnCanDeleteWarning
