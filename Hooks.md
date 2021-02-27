@@ -44,6 +44,9 @@ This example automatically bans any player (for 6 hours) that has >= 5 warnings 
 | Arguments | Type |
 | ---------- |------|
 | target | string |
+| targetname | string |
+| time | number |
+| archiveEntryId | number |
 
 ## Blockers
 
