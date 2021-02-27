@@ -12,7 +12,7 @@ These are all the hooks included:
 
 **Example:**
 
-```
+```lua
 hook.Add("xWarnPlayerWarned", "xWarnTest", function(warned, admin, reason) 
 	xWarn.Database.GetWarns(warned:SteamID64(), function(warns)
 		local onedayago = 0
