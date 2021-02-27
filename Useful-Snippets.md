@@ -13,4 +13,4 @@ hook.Add("xWarnWarnOnBan", "xWarnHandleWarnOnBan", function(target, targetname, 
 			xWarn.Database.CreateWarn(target, targetname, 0, "xWarn", "Banned - Additional warn to scale", banid)
 		end
 	end
-end)```
+end)
